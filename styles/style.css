@@ -3,8 +3,8 @@
 :root {
   --c-dark: #070a13;
   --c-light: #f1f5f9;
-  --c-slate200: oklch(90% 0.04 256.788);
-  --c-slate400: oklch(70.4% 0.04 256.788);
+  --c-slate200: oklch(90.445% 0.0128 255.641);
+  --c-slate400: oklch(73.731% 0.00495 258.552);
   --c-slate600: oklch(50% 0.04 256.788);
   --c-slate800: oklch(30% 0.04 256.788);
   --c-slate1000: oklch(10% 0.04 256.788);
@@ -12,6 +12,7 @@
   --c-indigo: oklch(67.3% 0.182 276.935);
   --c-orange: #ce5d1b;
   --c-cream: oklch(97.705% 0.01336 214.759);
+  --c-slateb: rgba(255, 255, 255, 0.464);
 
   /* SIZES */
   --size-xxs: 0.5rem;
@@ -29,6 +30,7 @@
   --size-8xl: 6rem;
   --size-9xl: 8rem;
   --size-10xl: 10rem;
+
 }
 
 *{
@@ -81,7 +83,20 @@ strong {
 
 
 
+header{
+  background-color: var(--c-slateb);
+  width: 100%;
+  padding: 1rem 2rem;
+}
 
+header nav ul{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+}
+
+/* header nav ui */
 
 .hero__title{
   font-weight: 800;
@@ -123,4 +138,25 @@ strong {
 
 .timetable{
   min-width: 200px;
+}
+
+
+footer{
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 1rem 2rem;
+  background-color: var(--c-slateb);
+}
+
+
+/* M */
+@media (min-width: 768px) {
+  footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+  }
 }
