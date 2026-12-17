@@ -3,14 +3,15 @@
 :root {
   --c-dark: #070a13;
   --c-light: #f1f5f9;
+  --c-slate200: oklch(90% 0.04 256.788);
   --c-slate400: oklch(70.4% 0.04 256.788);
   --c-slate600: oklch(50% 0.04 256.788);
   --c-slate800: oklch(30% 0.04 256.788);
   --c-slate1000: oklch(10% 0.04 256.788);
   --c-rose: oklch(64.5% 0.246 16.439);
   --c-indigo: oklch(67.3% 0.182 276.935);
-  --c-orange: oklch(58.636% 0.18032 38.64);
-  --c-cream: oklch(95.073% 0.03085 94.914);
+  --c-orange: #ce5d1b;
+  --c-cream: oklch(97.705% 0.01336 214.759);
 
   /* SIZES */
   --size-xxs: 0.5rem;
@@ -40,7 +41,11 @@ html {
 }
 
 body{
-  background-color: var(--c-cream);
+  /* background-color: var(--c-cream); */
+  background:
+    linear-gradient(rgba(120, 120, 120, 0.495), rgba(123, 123, 123, 0.495)),
+    url("/background.jpg");
+
   color: var(--c-dark);
 
   font-family: "Oxanium", sans-serif;
@@ -98,8 +103,24 @@ strong {
   padding: .5em 1.3rem;
   background-color: var(--c-light);
   /* animation: 0.2s; */
+  width: 100%;
+
 }
 
 .faq_item div{
-  background-color: var(--c-slate400);
+  background-color: var(--c-slate200);
+}
+
+.about__title{
+  
+  background-color: var(--c-orange);
+  font-size: var(--size-6xl);
+  color: var(--c-light);
+  padding: 0.5rem 1rem;
+}
+
+
+
+.timetable{
+  min-width: 200px;
 }

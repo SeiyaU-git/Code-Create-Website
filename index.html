@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>programingwebsite</title>
+    <title>Programming Website</title>
   </head>
   <body>
     <header class="header container">
@@ -14,15 +14,15 @@
             <a href="#about">About</a>
           </li>
           <li>
-            <a href="#featured"></a>
+            <a href="#featured">Featured</a>
           </li>
           <li>
-            <a href="#contact"></a>
+            <a href="#contact">Contact</a>
           </li>
         </ul>
       </nav>
     </header>
-    <main >
+    <main>
       
 
       <section class="hero container">
@@ -37,71 +37,136 @@
 
       <div>
       <p class="hero__text">
-        Date    : <strong>January 11-14th</strong><br>
-        ages    : <strong>8 - 14</strong><br>
-        Location: <strong>auckland</strong><br>
-        Venue   : <strong>Check website</strong><br>
-        Time    : <strong>9:30 - 11:30</strong><br>
+        Dates: <strong>January 11–14</strong><br>
+        Ages: <strong>8–14</strong><br>
+        Location: <strong>Auckland</strong><br>
+        Venue: <strong>Check the website</strong><br>
+        Time: <strong>9:30–11:30</strong><br>
       </p>
 
-      <button class="btn">Sign Up</button>
+      <a href="#signup" class="btn">Sign Up</a>
       </div>
       
       </div>
 
       </section>
-      <section class="container section">
-        <h2>Creativity | Logical Thinking | Problem Solving</h2>
-        <h1>GAME CREATION</h1> <p>$45/day</p>
-        <p>
-          This program is designed to teach kids how to code and problem solve through the fun process of making a game.  
-          The kids will learn to solve the problems by themselves and with help.  
-          They will also learn to help eachother and get creative with their ideas.
-        </p>
-
-        <p>
-          The kids will take home their game and new skills to continue creating and learning at home.  The skills they learn will help them in other areas of their life and can be applied to other coding languages.
-        </p>
+      <section class="container section about" id = "about">
+        <h1>About</h1>
+        <!-- <h1 class = "about__title">GAME CREATION</h1> <p>$45/day</p> -->
         
-        <h2>No experience needed</h2>
-        <img src="/hero.webp" alt="hero image" style="max-width: 320px; height: auto;" />
-      </section>
-      <section class="container section">
+        <!-- <h2>Creativity | Logical Thinking | Problem Solving</h2> -->
         
-        <h2>Time table</h2>
+        <div class = "special">
+          <div>
+            <p>
+              
+              This program is designed to teach kids how to <b class = "highlight">code</b> and <b class = "highlight">solve problems</b> 
+              through the fun process of <b class = "highlight">GAME CREATION</b>.  
+              They will also learn to help each other and get creative with their ideas.  <b class = "highlight">NO EXPERIENCE NEEDED</b>
+            </p>
 
-        <h2>meet the instructors</h2>
-        <p>Hi, I'm Seiya, a programing tutor with a passion for programming, creativity and helping young learners develop new skills.</p>
-        <p>"I want to be the teacher I wish I had when I was younger</p>
+            <br>
+
+            <p>
+              The kids will take home their game but more importantly, they will gain the ability to turn their ideas into reality.
+            </p>
+          </div>
+          <div>
+            <img src="/game.jpg" alt="hero image" style="max-width: 320px; height: auto;" />
+          </div>
+        </div>
+
+        
       </section>
+
       <section class="container section">
-        <h1>SIGN UP</h1>
-        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScX7HnshSipJrOwifMUON8xVqs19NazjbIRjJ9BMQl5xmQnSg/viewform?embedded=true" width="640" height="1156" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+        <div class="special">
+          <div class = "timetable">
+          <h2>Timetable</h2>
+            <p>Day one: Basics of coding</p>
+            <p>Day Two: Basics of coding</p>
+            <p>Day Three: Creating ideas</p>
+            <p>Day Four: Cooperation</p>
+          </div>
+
+          <div>
+          <h2>Meet the instructors</h2>
+          <p>Hi, I'm Seiya, a programming tutor with a passion for programming, creativity, and helping young learners develop new skills.</p>
+          
+          <p>"I want to be the teacher I wish I had when I was younger."</p>
+          </div>
+        </div>
       </section>
+
+      <section class="container section" id = "signup">
+        <h1>Sign Up</h1>
+        <h2><i>This is an interest form</i></h2>
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScX7HnshSipJrOwifMUON8xVqs19NazjbIRjJ9BMQl5xmQnSg/viewform?embedded=true" 
+        width="100%" height="1300" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+      </section>
+
       <section class="container section">
         <h1>FAQ</h1>
-
+        
         <details class = "faq_item">
           <summary>Will my child need to bring a laptop?</summary>
-          <div>Yes your child will have to bring their own laptop, 
-            if you guys are unable contact us and we can sort it out
+          <div>Yes, your child will need to bring their own laptop.
+            If you are unable to provide one, contact us and we can sort it out.
           </div>
         </details>
 
         <details class = "faq_item">
-          <summary>Is a chromebook ok?</summary>
-          <div>Yes a chromebook is just fine</div>
+          <summary>What will my child need?</summary>
+          <div>Required items include a laptop and a charger.<br>
+            Recommended items include a mouse and headphones.
+          </div>
         </details>
 
         <details class = "faq_item">
-          <summary>Does my kid need prior experience</summary>
-          <div>No this is designed for absolute beginners</div>
+          <summary>Is a Chromebook okay?</summary>
+          <div>Yes, a Chromebook is suitable.</div>
         </details>
 
         <details class = "faq_item">
-          <summary>What if my kid does have prior experience</summary>
-          <div>We offer challanges on the tv to add extra features to the game
-            these challenges are designed for such kids like this
+          <summary>Does my child need prior experience?</summary>
+          <div>No, this programme is designed for absolute beginners.</div>
+        </details>
+
+        <details class = "faq_item">
+          <summary>What if my child already has prior experience?</summary>
+          <div>We offer challenges on the TV that let children add extra features to their games.
+            These challenges are designed for children with prior experience.
+          </div>
+        </details>
+
+        <details class = "faq_item">
+          <summary>Can my child stay longer?</summary>
+          <div>Yes, your child may stay for a little longer.
+            For stays past 20 minutes, we offer a supervised extension of up to two hours.
+            The extension costs $10 per hour.
+          </div>
+        </details>
+
+        <details class = "faq_item">
+          <summary>What if my child cannot attend?</summary>
+          <div>Please text us at 02040886161.
+            We can arrange a free one-hour tutoring session for your child to catch up on what they missed.
+            The lesson can be scheduled at a time that is convenient for you.
+          </div>
+        </details>
+
+        <details class = "faq_item">
+          <summary>Will my child be safe during the programme?</summary>
+          <div>Yes, there will be a police-vetted adult on site who has first-aid experience.
+            We will also have a first-aid kit on site.
+            We have a strict no-bullying policy and will not tolerate any form of harassment.
+            We also have a strict policy against sharing personal information.
+          </div>
+        </details>
+
+        <details class = "faq_item">
+          <summary>Can I stay with my child during the first session?</summary>
+          <div>Of course. This can be a good way to meet other parents.
           </div>
         </details>
 
