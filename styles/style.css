@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap');
+
 :root {
   --c-dark: #070a13;
   --c-light: #f1f5f9;
@@ -7,6 +9,8 @@
   --c-slate1000: oklch(10% 0.04 256.788);
   --c-rose: oklch(64.5% 0.246 16.439);
   --c-indigo: oklch(67.3% 0.182 276.935);
+  --c-orange: oklch(58.636% 0.18032 38.64);
+  --c-cream: oklch(95.073% 0.03085 94.914);
 
   /* SIZES */
   --size-xxs: 0.5rem;
@@ -36,8 +40,11 @@ html {
 }
 
 body{
-  background-color: var(--c-dark);
-  color: var(--c-light);
+  background-color: var(--c-cream);
+  color: var(--c-dark);
+
+  font-family: "Oxanium", sans-serif;
+  font-weight: 600;
 }
 
 img, 
@@ -64,5 +71,35 @@ a {
 }
 
 strong {
-  color: var(--c-indigo)
+  color: var(--c-orange);
+}
+
+
+
+
+
+.hero__title{
+  font-weight: 800;
+  font-size: var(--size-6xl);
+}
+
+.hero__subtitle {
+  font-weight: 800;
+  font-size: var(--size-4xl);
+}
+
+.hero__text{
+  font-size: var(--size-2xl);
+}
+
+
+
+.faq_item{
+  padding: .5em 1.3rem;
+  background-color: var(--c-light);
+  /* animation: 0.2s; */
+}
+
+.faq_item div{
+  background-color: var(--c-slate400);
 }

@@ -7,22 +7,107 @@
     <title>programingwebsite</title>
   </head>
   <body>
-    <article class="container">
-      <h1>Welcome to My Website</h1>
-      <p>This is a simple example of a responsive layout using CSS Grid.</p>
-      <p>lorem <strong>indigo</strong> dolor sit amet lorem 
-      ipsum dolor sit <a>amet</a></p>
-      <button class="btn">button</button>
-    </article>
+    <header class="header container">
+      <nav>
+        <ul>
+          <li>
+            <a href="#about">About</a>
+          </li>
+          <li>
+            <a href="#featured"></a>
+          </li>
+          <li>
+            <a href="#contact"></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main >
+      
 
-    <article class="container section">
-      <h1>Welcome to My Website</h1>
-      <p>This is a simple example of a responsive layout using CSS Grid.</p>
-      <p>lorem <strong>indigo</strong> dolor sit amet lorem 
-      ipsum dolor sit <a>amet</a></p>
-      <button class="btn">button</button>
-    </article>
+      <section class="hero container">
+        <h1 class = "hero__title"><strong>CODING & CREATION</strong></h1>
+      <h2 class="hero__subtitle">Holiday Program</h2>
+      
+      <div class="special">
 
+      <div>
+      <img src="/hero.webp" alt="hero image" style="max-width: 320px; height: auto;" />
+      </div>
+
+      <div>
+      <p class="hero__text">
+        Date    : <strong>January 11-14th</strong><br>
+        ages    : <strong>8 - 14</strong><br>
+        Location: <strong>auckland</strong><br>
+        Venue   : <strong>Check website</strong><br>
+        Time    : <strong>9:30 - 11:30</strong><br>
+      </p>
+
+      <button class="btn">Sign Up</button>
+      </div>
+      
+      </div>
+
+      </section>
+      <section class="container section">
+        <h2>Creativity | Logical Thinking | Problem Solving</h2>
+        <h1>GAME CREATION</h1> <p>$45/day</p>
+        <p>
+          This program is designed to teach kids how to code and problem solve through the fun process of making a game.  
+          The kids will learn to solve the problems by themselves and with help.  
+          They will also learn to help eachother and get creative with their ideas.
+        </p>
+
+        <p>
+          The kids will take home their game and new skills to continue creating and learning at home.  The skills they learn will help them in other areas of their life and can be applied to other coding languages.
+        </p>
+        
+        <h2>No experience needed</h2>
+        <img src="/hero.webp" alt="hero image" style="max-width: 320px; height: auto;" />
+      </section>
+      <section class="container section">
+        
+        <h2>Time table</h2>
+
+        <h2>meet the instructors</h2>
+        <p>Hi, I'm Seiya, a programing tutor with a passion for programming, creativity and helping young learners develop new skills.</p>
+        <p>"I want to be the teacher I wish I had when I was younger</p>
+      </section>
+      <section class="container section">
+        <h1>SIGN UP</h1>
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScX7HnshSipJrOwifMUON8xVqs19NazjbIRjJ9BMQl5xmQnSg/viewform?embedded=true" width="640" height="1156" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+      </section>
+      <section class="container section">
+        <h1>FAQ</h1>
+
+        <details class = "faq_item">
+          <summary>Will my child need to bring a laptop?</summary>
+          <div>Yes your child will have to bring their own laptop, 
+            if you guys are unable contact us and we can sort it out
+          </div>
+        </details>
+
+        <details class = "faq_item">
+          <summary>Is a chromebook ok?</summary>
+          <div>Yes a chromebook is just fine</div>
+        </details>
+
+        <details class = "faq_item">
+          <summary>Does my kid need prior experience</summary>
+          <div>No this is designed for absolute beginners</div>
+        </details>
+
+        <details class = "faq_item">
+          <summary>What if my kid does have prior experience</summary>
+          <div>We offer challanges on the tv to add extra features to the game
+            these challenges are designed for such kids like this
+          </div>
+        </details>
+
+      </section>
+    </main>
+    <footer></footer>
     <div id="app"></div>
     <script type="module" src="./src/main.js"></script>
     

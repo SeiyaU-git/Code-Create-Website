@@ -17,6 +17,7 @@
     margin-left: auto;
     padding-left: 0.5rem;
     padding-right: 0.5rem;
+    border: 1px red solid;
 }
 
 .section{
@@ -28,12 +29,19 @@
     .container {
         max-width: 475px;
     }
+
+    
 }
 
 /* S */
 @media (min-width: 640px) {
     .container {
         max-width: 640px;
+    }
+
+    .special{
+        display: flex;
+        gap: 1rem;
     }
 }
 
@@ -42,6 +50,8 @@
     .container {
         max-width: 768px;
     }
+
+
 }
 
 /* L */
@@ -53,6 +63,9 @@
     .section{
         margin-top: 10rem;
     }
+
+
+
 }
 
 /* XL */
