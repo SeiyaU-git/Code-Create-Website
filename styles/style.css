@@ -12,7 +12,7 @@
   --c-indigo: oklch(67.3% 0.182 276.935);
   --c-orange: #ce5d1b;
   --c-cream: oklch(97.705% 0.01336 214.759);
-  --c-slateb: rgba(255, 255, 255, 0.464);
+  --c-slateb: rgb(255, 255, 255);
 
   /* SIZES */
   --size-xxs: 0.5rem;
@@ -45,8 +45,11 @@ html {
 body{
   /* background-color: var(--c-cream); */
   background:
-    linear-gradient(rgba(120, 120, 120, 0.495), rgba(123, 123, 123, 0.495)),
+    linear-gradient(rgba(245, 245, 245, 0.8), rgba(245, 245, 245, 0.8)),
     url("/background.jpg");
+  background-size: cover;
+  /* background-position: center; */
+  /* background-attachment: fixed; */
 
   color: var(--c-dark);
 
@@ -87,13 +90,84 @@ header{
   background-color: var(--c-slateb);
   width: 100%;
   padding: 1rem 2rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
 }
 
-header nav ul{
-  display: flex;
+.header__title{
+  font-weight: 800;
+  font-size: var(--size-4xl);
+  display: inline-block;
+}
+
+
+
+
+header nav{
+  display: none;
   justify-content: space-between;
   align-items: center;
   flex-direction: row;
+  justify-content: space-between;
+  /* width: 100%; */
+  flex-grow: 1;
+  margin-left: 2rem;
+}
+
+header nav a{
+  text-decoration: none;
+  color: var(--c-dark);
+  font-weight: 600;
+  font-size: var(--size-xl);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
+
+header nav a:hover{
+  background-color: var(--c-slate200);
+  color: var(--c-dark);
+  transition: 0.2s;
+}
+
+
+.hook {
+  padding-top: var(--size-10xl);
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.495), rgba(52, 52, 52, 0)),
+    url("/hero.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 2rem 2rem;
+    padding-top: 10rem;
+}
+
+.hook_text{
+  font-size: var(--size-6xl);
+  font-weight: 800;
+  color: var(--c-light);
+  /* text-shadow: 0 0 10px var(--c-light); */
+}
+
+.hook h1, .hook h2{
+  font-weight: 800;
+  /* background-color: var(--c-orange);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-fill-color: transparent; */
+  text-shadow: 0 0 10px var(--c-light);
+}
+
+.hook h2{
+  color: var(--c-light);
+}
+
+.hook h1{
+  background-color: var(--c-white);
 }
 
 /* header nav ui */
@@ -113,6 +187,16 @@ header nav ul{
 }
 
 
+.hero_left{
+  width: 300px;
+  /* padding: 1rem 1rem; */
+  align-items: center;
+  /* background-color: var(--c-orange); */
+}
+
+.signup{
+  margin-top: 1rem;
+}
 
 .faq_item{
   padding: .5em 1.3rem;
@@ -135,10 +219,33 @@ header nav ul{
 }
 
 
-
 .timetable{
-  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
+
+/* .timetable{
+  padding: 0.5rem 0.5rem; */
+  /* border: black 1px solid; */
+
+.modules{
+  margin-top: 0.5rem;
+}
+
+.modules span{
+  /* background-color: var(--c-orange);  */
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  color: var(--c-dark);
+  font-weight: 800;
+
+}
+
+
+/* .timetable{
+  min-width: 200px;
+} */
 
 
 footer{
@@ -159,4 +266,10 @@ footer{
     align-items: center;
     flex-direction: row;
   }
+
+  header nav{
+    display: flex;
+  }
 }
+
+

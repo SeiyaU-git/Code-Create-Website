@@ -8,47 +8,55 @@
   </head>
   <body>
     <header class="header">
-      <h1 class = "hero__title"><strong>CODING & CREATION</strong></h1>
-      <!-- <nav>
-        <ul>
-          <li>
-            <a href="#about">About</a>
-          </li>
-          <li>
-            <a href="#featured">Featured</a>
-          </li>
-          <li>
-            <a href="#contact">Contact</a>
-          </li>
-        </ul>
-      </nav> -->
+      <h1 class = "header__title"><strong>CODE & CREATE</strong></h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#signup">Sign Up</a>
+        <a href="#faq">FAQ</a>
+        <a href="#footer">Contact</a>
+      </nav>
     </header>
     <main>
-      
+      <section class = "hook">
+      <h1 class ="hook_text"><strong>CODE & CREATE</strong></h1>
+      <h2>HOLIDAY PROGRAMMM</h2>  
+      <h1><strong>by Holigram</strong></h1>
+      </section>  
 
       <section class="hero container section">
         <!-- <h1 class = "hero__title"><strong>CODING & CREATION</strong></h1> -->
-      <h2 class="hero__subtitle">Holiday Program</h2>
+      <h2 class="hero__subtitle">Details</h2>
       
       <div class="special">
 
-      <div>
-      <img src="/hero.webp" alt="hero image" style="max-width: 320px; height: auto;" />
+        <div class="hero_left">
+          <h1>Create a Game</h1>
+          <p>Learn to code through creativity and experimentation.</p>
+          
+          <br>
+
+          <h2>4 DAYS OF HANDS-ON LEARNING</h2>
+          <p>Creativity · Logic · Problem solving</p>
+
+        <!-- <img src="/hero.webp" alt="hero image" style="max-width: 320px; height: auto;" /> -->
+        </div>
+
+        <div>
+        <p class="hero__text">
+          Dates: <strong>January 11–14</strong><br>
+          Ages: <strong>8–14</strong><br>
+          Location: <strong>Auckland</strong><br>
+          Venue: <strong>Check the website</strong><br>
+          Time: <strong>9:30–12:00</strong><br>
+          Price: <strong>$45/day</strong><br>
+        </p>
+        </div>
+        
+        
+
       </div>
 
-      <div>
-      <p class="hero__text">
-        Dates: <strong>January 11–14</strong><br>
-        Ages: <strong>8–14</strong><br>
-        Location: <strong>Auckland</strong><br>
-        Venue: <strong>Check the website</strong><br>
-        Time: <strong>9:30–11:30</strong><br>
-      </p>
-
-      <a href="#signup" class="btn">Sign Up</a>
-      </div>
-      
-      </div>
+      <a href="#signup" class="btn signup">Sign Up</a>
 
       </section>
       <section class="container section about" id = "about">
@@ -61,9 +69,9 @@
           <div>
             <p>
               
-              This program is designed to teach kids how to <b class = "highlight">code</b> and <b class = "highlight">solve problems</b> 
-              through the fun process of <b class = "highlight">GAME CREATION</b>.  
-              They will also learn to help each other and get creative with their ideas.  <b class = "highlight">NO EXPERIENCE NEEDED</b>
+              This program is designed to teach kids how to code and solve problems
+              through the fun process of GAME CREATION.
+              They will also learn to help each other and get creative with their ideas. NO EXPERIENCE NEEDED
             </p>
 
             <br>
@@ -72,30 +80,72 @@
               The kids will take home their game but more importantly, they will gain the ability to turn their ideas into reality.
             </p>
           </div>
-          <div>
-            <img src="/game.jpg" alt="hero image" style="max-width: 320px; height: auto;" />
+          <div class="center">
+            <img src="/game2.png" alt="hero image" style="max-width: 320px; height: auto;" />
+            <h2>Learn to create this!</h2>
           </div>
         </div>
 
         
       </section>
 
-      <section class="container section">
-        <div class="special">
-          <div class = "timetable">
-          <h2>Timetable</h2>
-            <p>Day one: Basics of coding</p>
-            <p>Day Two: Basics of coding</p>
-            <p>Day Three: Creating ideas</p>
-            <p>Day Four: Cooperation</p>
-          </div>
 
-          <div>
-          <h2>Meet the instructors</h2>
+      <section class="container section">
+        <h2>Meet the instructors</h2>
           <p>Hi, I'm Seiya, a programming tutor with a passion for programming, creativity, and helping young learners develop new skills.</p>
           
           <p>"I want to be the teacher I wish I had when I was younger."</p>
+      </section>
+
+      <section class="container section">
+        <div class="special half">
+          <div class = "timetable">
+          <h2>Timetable</h2>
+            <div>
+            <p><strong>Day One:</strong> Learn the basics of coding, create a moving character and a basic game loop</p>
+            <div class = "modules">
+              <p>modules: <span>greenflag</span> | <span>forever</span> | <span>movement</span> | <span>stop</span></p>
+            </div>
+            </div>
+
+            <div class = "break"></div>
+
+            <div>
+              <p><strong>Day Two:</strong> More on coding concepts, add a main menu and gameover screen</p>
+              <div class="modules">
+                <p>modules: <span>broadcast</span> | <span>variables</span> | <span>sound</span> | <span>animation</span></p>
+              </div>
+            </div>
+
+            <div class="break"></div>
+
+            <div>
+              <p><strong>Day Three:</strong> Challenge the coding skills by implementing your own features and ideas</p>
+              <div class="modules">
+                <p>modules: <span>if/else</span> | <span>touching</span> | <span>random</span> | <span>score</span></p>
+              </div>
+            </div>
+
+            <div class="break"></div>
+
+            <div>
+              <p><strong>Day Four:</strong> Final project work, presentation and playing each other's games</p>
+              <div class="modules">
+                <p>modules: <span>testing</span> | <span>debugging</span> | <span>polishing</span> | <span>sharing</span></p>
+              </div>
+            </div>
           </div>
+
+          <!-- <div>
+            <h2>Modules</h2>
+            <p>Play around</p>
+            <p>foever</p>
+            <p>if else</p>
+            <p>movement</p>
+            <p>touching</p>
+            <p>random</p>
+            <p>stop all</p>
+          </div> -->
         </div>
       </section>
 
@@ -104,77 +154,79 @@
         <h2><i>This is an interest form</i></h2>
         <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScX7HnshSipJrOwifMUON8xVqs19NazjbIRjJ9BMQl5xmQnSg/viewform?embedded=true" 
         width="100%" height="1300" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+        
+        <a href="https://forms.gle/fzxXzJwYRajYXj9u8" class="btn">Click here if form is not loading</a>
       </section>
 
-      <section class="container section">
+      <section class="container section" id = "faq">
         <h1>FAQ</h1>
         
         <details class = "faq_item">
           <summary>Will my child need to bring a laptop?</summary>
-          <div>Yes, your child will need to bring their own laptop.
-            If you are unable to provide one, contact us and we can sort it out.
+          <div><strong>Yes, your child will need to bring their own laptop.</strong>
+            If you are unable to provide one, <strong>contact us</strong> and we can sort it out.
           </div>
         </details>
 
         <details class = "faq_item">
           <summary>What will my child need?</summary>
-          <div>Required items include a laptop and a charger.<br>
-            Recommended items include a mouse and headphones.
+          <div><strong>Required items:</strong> laptop and charger.<br>
+            <strong>Recommended items:</strong> mouse and headphones.
           </div>
         </details>
 
         <details class = "faq_item">
           <summary>Is a Chromebook okay?</summary>
-          <div>Yes, a Chromebook is suitable.</div>
+          <div><strong>Yes, a Chromebook is suitable.</strong></div>
         </details>
 
         <details class = "faq_item">
           <summary>Does my child need prior experience?</summary>
-          <div>No, this programme is designed for absolute beginners.</div>
+          <div><strong>No, this programme is designed for absolute beginners.</strong></div>
         </details>
 
         <details class = "faq_item">
           <summary>What if my child already has prior experience?</summary>
           <div>We offer challenges on the TV that let children add extra features to their games.
-            These challenges are designed for children with prior experience.
+            <strong>These challenges are designed for children with prior experience.</strong>
           </div>
         </details>
 
         <details class = "faq_item">
           <summary>Can my child stay longer?</summary>
-          <div>Yes, your child may stay for a little longer.
+          <div><strong>Yes, your child may stay for a little longer.</strong>
             For stays past 20 minutes, we offer a supervised extension of up to two hours.
-            The extension costs $10 per hour.
+            <strong>The extension costs $10 per hour.</strong>
           </div>
         </details>
 
         <details class = "faq_item">
           <summary>What if my child cannot attend?</summary>
-          <div>Please text us at 02040886161.
-            We can arrange a free one-hour tutoring session for your child to catch up on what they missed.
+          <div><strong>Please text us at 02040886161.</strong>
+            We can arrange a <strong>free one-hour tutoring session</strong> for your child to catch up on what they missed.
             The lesson can be scheduled at a time that is convenient for you.
           </div>
         </details>
 
         <details class = "faq_item">
           <summary>Will my child be safe during the programme?</summary>
-          <div>Yes, there will be a police-vetted adult on site who has first-aid experience.
-            We will also have a first-aid kit on site.
-            We have a strict no-bullying policy and will not tolerate any form of harassment.
-            We also have a strict policy against sharing personal information.
+          <div><strong>Yes, there will be a police-vetted adult on site who has first-aid experience.</strong>
+            We will also have a <strong>first-aid kit</strong> on site.
+            We have a <strong>strict no-bullying policy</strong> and will not tolerate any form of harassment.
+            We also have a <strong>strict policy against sharing personal information.</strong>
           </div>
         </details>
 
         <details class = "faq_item">
           <summary>Can I stay with my child during the first session?</summary>
-          <div>Of course. This can be a good way to meet other parents.
+          <div><strong>Of course.</strong> This can be a good way to meet other parents.
           </div>
         </details>
 
       </section>
     </main>
-    <footer class = "section">
-      <p>Copyright © 2024 Seiya. All rights reserved.</p> <p>Contact: 02040886161</p> <p>seiyau.work@gmail.com</p>
+    <footer class = "section" id = "footer">
+      <p>Copyright © 2026 Seiya. All rights reserved.</p> <p>02040886161</p> <p>HoligramCode@gmail.com</p>
 
     </footer>
     <div id="app"></div>
