@@ -206,6 +206,11 @@ header nav a:hover{
 
 }
 
+.faq_item:hover{
+  background-color: var(--c-slate200);
+  transition: 0.2s;
+}
+
 .faq_item div{
   background-color: var(--c-slate200);
 }
